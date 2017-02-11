@@ -13,3 +13,6 @@ http://vision.in.tum.de/data/datasets/rgbd-dataset/download
 
 # New College
 http://www.robots.ox.ac.uk/NewCollegeData/index.php?n=Main.Downloads
+
+# New Tsukuba stereo dataset
+http://www.cvlab.cs.tsukuba.ac.jp/dataset/tsukubastereo.php
