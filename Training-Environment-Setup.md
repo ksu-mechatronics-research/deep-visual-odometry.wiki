@@ -10,11 +10,7 @@ install tensorflow (with or without gpu)
 
 install keras:
 
-    pip3 install hdf5
-    pip3 install pyyaml
-    pip3 install numpy
-    pip3 install scipy
-    pip3 install keras
+    pip3 install hdf5 pyyaml numpy scipy keras
 
 install kitti dataset tool:
 
