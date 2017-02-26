@@ -12,6 +12,6 @@ install keras:
 
     pip3 install h5py pyyaml numpy scipy keras
 
-install kitti dataset tool:
+install tools for accessing data:
 
     pip install pykitti numpy-quaternion
