@@ -14,4 +14,4 @@ install keras:
 
 install tools for accessing data:
 
-    pip install pykitti numpy-quaternion
+    pip3 install pykitti numpy-quaternion
