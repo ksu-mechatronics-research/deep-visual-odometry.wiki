@@ -14,4 +14,4 @@ install keras:
 
 install kitti dataset tool:
 
-    pip install pykitti
+    pip install pykitti numpy-quaternion
